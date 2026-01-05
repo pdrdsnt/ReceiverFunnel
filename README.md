@@ -93,12 +93,3 @@ tokio-stream = "0.1"
 MIT — feel free to copy and adapt.
 
 ---
-
-If you want, I can:
-
-* Add an example crate with `Cargo.toml` and the file laid out.
-* Replace the id allocation with a faster allocator (e.g. small freelist).
-* Add tests or make the `subscriptions` registry expose more information about active subscriptions.
-
-Tell me which you want and I’ll extend the README or create example files.
-
